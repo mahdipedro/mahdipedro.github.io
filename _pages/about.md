@@ -23,6 +23,8 @@ News
 ======
 * 2026-7. Our S10 proposal (GPU-Accelerated Computational Infrastructure for Biomedically Driven Applications) got funded by the NIH.
 
+* 2026-6. Our paper (Multi-Site, Multi-Frequency Ultrasound Characterization for Wearable Ankle Edema Sensing) got accepted for the 2026 IEEE 22nd International Conference on Body Sensor Networks (BSN).
+
 * 2026-4. Our R25 proposal (Advancing Digital Health Technology: A Summer Research Program for High School and Community College Educators
 ) got funded by the NIH.
 
